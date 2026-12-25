@@ -1,0 +1,41 @@
+name: Segnalazione Bug / Bug Report
+description: Segnala un errore o un malfunzionamento di GioScout / Report an issue with GioScout
+title: "[BUG] "
+labels: ["bug"]
+body:
+  - type: textarea
+    id: description
+    attributes:
+      label: Descrivi il problema / Describe the bug
+      description: Spiega chiaramente cosa non funziona / Clear description of what is not working
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: Come riprodurre l'errore / Steps to reproduce
+      placeholder: |
+        1. Open Boss 01/02...
+        2. Click on...
+        3. See the error...
+    validations:
+      required: true
+  - type: input
+    id: version
+    attributes:
+      label: Versione GioScout / Version
+      placeholder: "es. 0.1.0"
+    validations:
+      required: true
+  - type: dropdown
+    id: browser
+    attributes:
+      label: Browser & Estensione / Browser & Extension
+      options:
+        - Chrome + Violentmonkey
+        - Firefox + Violentmonkey
+        - Edge + Violentmonkey
+        - Tampermonkey
+        - Altro / Other
+    validations:
+      required: true
